@@ -27,7 +27,7 @@ export default function PolicyEditor({config,nodes,active,onSelectPolicy,onMonit
   setIds(next);
   if(next.length)onSelectPolicy(next.at(-1));
  }
- return <main className="policy-gallery" aria-label="Policy gallery">
+ return <main className="policy-gallery" aria-label="Policy history">
   <header className="compare-heading"><h2>Compare policies</h2><small>{selected.length} / 2</small></header>
   <div className="library-tools"><select aria-label="Policy collection" value={group} onChange={e=>{setGroup(e.target.value);setPage(0)}}><option value="all">All policies</option><option value="saved">My runs</option><option value="examples">Examples</option></select><input type="search" aria-label="Search policies by name" placeholder="Search policies" value={query} onChange={e=>{setQuery(e.target.value);setPage(0)}}/></div>
   <GalleryPlayback active={active} duration={config.duration}>
