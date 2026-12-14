@@ -1,0 +1,362 @@
+[
+  {
+    "seed": 42,
+    "variant": "baseline",
+    "config": {
+      "seed": 42,
+      "robots": 5,
+      "buffer": 3,
+      "dispatch": "fifo",
+      "incident": true,
+      "junctionControl": true,
+      "duration": 1200
+    },
+    "completed": 13,
+    "cycle": 625.0769230769231,
+    "utilization": 72.33971690258119,
+    "wait": 229,
+    "wip": 27
+  },
+  {
+    "seed": 42,
+    "variant": "nearest",
+    "config": {
+      "seed": 42,
+      "robots": 5,
+      "buffer": 3,
+      "dispatch": "nearest",
+      "incident": true,
+      "junctionControl": true,
+      "duration": 1200
+    },
+    "completed": 13,
+    "cycle": 606.6153846153846,
+    "utilization": 71.3405495420483,
+    "wait": 155,
+    "wip": 27
+  },
+  {
+    "seed": 42,
+    "variant": "larger-fleet",
+    "config": {
+      "seed": 42,
+      "robots": 8,
+      "buffer": 3,
+      "dispatch": "fifo",
+      "incident": true,
+      "junctionControl": true,
+      "duration": 1200
+    },
+    "completed": 15,
+    "cycle": 602.8666666666667,
+    "utilization": 44.712739383846795,
+    "wait": 169,
+    "wip": 25
+  },
+  {
+    "seed": 42,
+    "variant": "no-interruption",
+    "config": {
+      "seed": 42,
+      "robots": 5,
+      "buffer": 3,
+      "dispatch": "fifo",
+      "incident": false,
+      "junctionControl": true,
+      "duration": 1200
+    },
+    "completed": 14,
+    "cycle": 542.0714285714286,
+    "utilization": 81.06577851790175,
+    "wait": 161,
+    "wip": 26
+  },
+  {
+    "seed": 43,
+    "variant": "baseline",
+    "config": {
+      "seed": 43,
+      "robots": 5,
+      "buffer": 3,
+      "dispatch": "fifo",
+      "incident": true,
+      "junctionControl": true,
+      "duration": 1200
+    },
+    "completed": 14,
+    "cycle": 569.4285714285714,
+    "utilization": 73.10574521232306,
+    "wait": 183,
+    "wip": 28
+  },
+  {
+    "seed": 43,
+    "variant": "nearest",
+    "config": {
+      "seed": 43,
+      "robots": 5,
+      "buffer": 3,
+      "dispatch": "nearest",
+      "incident": true,
+      "junctionControl": true,
+      "duration": 1200
+    },
+    "completed": 17,
+    "cycle": 571.1764705882352,
+    "utilization": 73.67194004995837,
+    "wait": 121,
+    "wip": 25
+  },
+  {
+    "seed": 43,
+    "variant": "larger-fleet",
+    "config": {
+      "seed": 43,
+      "robots": 8,
+      "buffer": 3,
+      "dispatch": "fifo",
+      "incident": true,
+      "junctionControl": true,
+      "duration": 1200
+    },
+    "completed": 15,
+    "cycle": 593.0666666666667,
+    "utilization": 43.15154038301416,
+    "wait": 83,
+    "wip": 27
+  },
+  {
+    "seed": 43,
+    "variant": "no-interruption",
+    "config": {
+      "seed": 43,
+      "robots": 5,
+      "buffer": 3,
+      "dispatch": "fifo",
+      "incident": false,
+      "junctionControl": true,
+      "duration": 1200
+    },
+    "completed": 17,
+    "cycle": 522.8235294117648,
+    "utilization": 84.01332223147377,
+    "wait": 174,
+    "wip": 25
+  },
+  {
+    "seed": 44,
+    "variant": "baseline",
+    "config": {
+      "seed": 44,
+      "robots": 5,
+      "buffer": 3,
+      "dispatch": "fifo",
+      "incident": true,
+      "junctionControl": true,
+      "duration": 1200
+    },
+    "completed": 13,
+    "cycle": 579.8461538461538,
+    "utilization": 68.90924229808493,
+    "wait": 128,
+    "wip": 28
+  },
+  {
+    "seed": 44,
+    "variant": "nearest",
+    "config": {
+      "seed": 44,
+      "robots": 5,
+      "buffer": 3,
+      "dispatch": "nearest",
+      "incident": true,
+      "junctionControl": true,
+      "duration": 1200
+    },
+    "completed": 14,
+    "cycle": 609.7142857142857,
+    "utilization": 67.39383846794338,
+    "wait": 113,
+    "wip": 27
+  },
+  {
+    "seed": 44,
+    "variant": "larger-fleet",
+    "config": {
+      "seed": 44,
+      "robots": 8,
+      "buffer": 3,
+      "dispatch": "fifo",
+      "incident": true,
+      "junctionControl": true,
+      "duration": 1200
+    },
+    "completed": 13,
+    "cycle": 585.6923076923077,
+    "utilization": 47.09616985845129,
+    "wait": 128,
+    "wip": 28
+  },
+  {
+    "seed": 44,
+    "variant": "no-interruption",
+    "config": {
+      "seed": 44,
+      "robots": 5,
+      "buffer": 3,
+      "dispatch": "fifo",
+      "incident": false,
+      "junctionControl": true,
+      "duration": 1200
+    },
+    "completed": 17,
+    "cycle": 536.5882352941177,
+    "utilization": 79.80016652789342,
+    "wait": 170,
+    "wip": 24
+  },
+  {
+    "seed": 45,
+    "variant": "baseline",
+    "config": {
+      "seed": 45,
+      "robots": 5,
+      "buffer": 3,
+      "dispatch": "fifo",
+      "incident": true,
+      "junctionControl": true,
+      "duration": 1200
+    },
+    "completed": 13,
+    "cycle": 551,
+    "utilization": 72.9225645295587,
+    "wait": 174,
+    "wip": 29
+  },
+  {
+    "seed": 45,
+    "variant": "nearest",
+    "config": {
+      "seed": 45,
+      "robots": 5,
+      "buffer": 3,
+      "dispatch": "nearest",
+      "incident": true,
+      "junctionControl": true,
+      "duration": 1200
+    },
+    "completed": 15,
+    "cycle": 588.6,
+    "utilization": 71.32389675270608,
+    "wait": 177,
+    "wip": 27
+  },
+  {
+    "seed": 45,
+    "variant": "larger-fleet",
+    "config": {
+      "seed": 45,
+      "robots": 8,
+      "buffer": 3,
+      "dispatch": "fifo",
+      "incident": true,
+      "junctionControl": true,
+      "duration": 1200
+    },
+    "completed": 15,
+    "cycle": 583.3333333333334,
+    "utilization": 48.40757701915071,
+    "wait": 162,
+    "wip": 27
+  },
+  {
+    "seed": 45,
+    "variant": "no-interruption",
+    "config": {
+      "seed": 45,
+      "robots": 5,
+      "buffer": 3,
+      "dispatch": "fifo",
+      "incident": false,
+      "junctionControl": true,
+      "duration": 1200
+    },
+    "completed": 17,
+    "cycle": 518.5294117647059,
+    "utilization": 84.31307243963364,
+    "wait": 268,
+    "wip": 25
+  },
+  {
+    "seed": 46,
+    "variant": "baseline",
+    "config": {
+      "seed": 46,
+      "robots": 5,
+      "buffer": 3,
+      "dispatch": "fifo",
+      "incident": true,
+      "junctionControl": true,
+      "duration": 1200
+    },
+    "completed": 13,
+    "cycle": 582.5384615384615,
+    "utilization": 71.54038301415487,
+    "wait": 99,
+    "wip": 29
+  },
+  {
+    "seed": 46,
+    "variant": "nearest",
+    "config": {
+      "seed": 46,
+      "robots": 5,
+      "buffer": 3,
+      "dispatch": "nearest",
+      "incident": true,
+      "junctionControl": true,
+      "duration": 1200
+    },
+    "completed": 13,
+    "cycle": 547.5384615384615,
+    "utilization": 71.85678601165695,
+    "wait": 123,
+    "wip": 29
+  },
+  {
+    "seed": 46,
+    "variant": "larger-fleet",
+    "config": {
+      "seed": 46,
+      "robots": 8,
+      "buffer": 3,
+      "dispatch": "fifo",
+      "incident": true,
+      "junctionControl": true,
+      "duration": 1200
+    },
+    "completed": 15,
+    "cycle": 592.2,
+    "utilization": 43.744796003330556,
+    "wait": 129,
+    "wip": 27
+  },
+  {
+    "seed": 46,
+    "variant": "no-interruption",
+    "config": {
+      "seed": 46,
+      "robots": 5,
+      "buffer": 3,
+      "dispatch": "fifo",
+      "incident": false,
+      "junctionControl": true,
+      "duration": 1200
+    },
+    "completed": 13,
+    "cycle": 527.3846153846154,
+    "utilization": 82.14820982514571,
+    "wait": 274,
+    "wip": 29
+  }
+]

@@ -1,0 +1,12 @@
+3D models and SVG preview: original procedural designs created for Relay.
+Generation source: src/scene/assets.js
+
+Environment lighting texture:
+Machine Shop 02 by Sergej Majboroda, Poly Haven
+Source: https://polyhaven.com/a/machine_shop_02
+File: machine_shop_02_1k.hdr
+License: CC0 https://polyhaven.com/license
+Used as environment lighting/reflections, not as the modeled factory geometry.
+
+Additional asset library researched (not bundled or used):
+Kenney Factory Kit, https://kenney.nl/assets/factory-kit (CC0).
