@@ -5,13 +5,15 @@ export function observedEdges(frame,stations){
  for(const r of frame.robots){
   const station=stations.find(s=>s.node===r.target);
   const action={loading:'Loading',unloading:'Unloading',pickup:'Going to pickup',loaded:'Transporting'}[r.state];
-  if(station&&action)link(r.id,station.id,action);
-  if(r.charging||r.state==='returning')link(r.id,'Charging '+r.id.slice(1),r.charging?'Charging':'Returning');
-  if(!r.waiting)continue;
-  if(r.waitReason!=='occupied'){
-   link(r.id,'Junction',r.waitReason==='junction-signal'?'Red light':'Closure');
-   continue;
+  const toCharger=r.charging||r.state==='returning';
+  const destination=toCharger?'Charging '+r.id.slice(1):station?.id;
+  const signalWait=r.waiting&&r.waitReason==='junction-signal';
+  const closureWait=r.waiting&&r.waitReason==='junction-closure';
+  const activity=toCharger?(r.charging?'Charging':'Returning'):action;
+  if(destination&&activity){
+   link(r.id,destination,signalWait?'Waiting at signal':closureWait?'Waiting for reopening':activity);
   }
+  if(!r.waiting||r.waitReason!=='occupied')continue;
   if(r.waitPeer){link(r.id,r.waitPeer,'Yielding');continue}
   const [next,dock]=r.path;
   const targets=[next];
