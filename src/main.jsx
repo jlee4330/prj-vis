@@ -183,6 +183,9 @@ function App({run:recording}){
   pending.current=true;setPhase('Generating scenario…');setGenerationError('');setPlaying(false);
   try{
    const response=await fetch('/api/scenario',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({rules})});
+   if(!response.headers.get('content-type')?.includes('application/json')){
+    throw Error('Scenario API returned HTTP '+response.status+' without JSON. Check that /api/scenario is deployed.');
+   }
    const scenario=await response.json();
    if(!response.ok)throw Error(scenario.error??'Scenario generation failed.');
    setPhase('Computing trajectories…');

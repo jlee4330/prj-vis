@@ -23,7 +23,7 @@ export async function createScenario(rules,key,request=fetch){
    text:{format:{type:'json_schema',name:'factory_scenario',strict:true,schema}}
   })
  });
- if(response.status===401)throw Error('OpenAI authentication failed (401). Update OPENAI_API_KEY in .env.local and restart the development server.');
+ if(response.status===401)throw Error('OpenAI authentication failed (401). Check OPENAI_API_KEY in the server environment.');
  if(!response.ok)throw Error('OpenAI request failed (HTTP '+response.status+'). Check the server key and model access.');
  const data=await response.json();
  const output=data.output?.flatMap(item=>item.content??[]).find(c=>c.type==='output_text');

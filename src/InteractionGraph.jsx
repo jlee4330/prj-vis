@@ -15,7 +15,7 @@ export default function InteractionGraph({run,second,selected,onSelect,conflict,
   if(i<3||edges.some(e=>resourceId(e.to)===id))pos.set(id,{x:246,y:42+i*54});
  });
  const height=72+(Math.max(ids.length,resources.length)-1)*54;
- const color=id=>robotColor(id);
+ const color=id=>ids.includes(id)?robotColor(id):'#a9bfcc';
  return <section className="interaction-view">
  <header><strong>Current interactions</strong><time>{new Date(second*1000).toISOString().slice(14,19)}</time></header>
  <svg viewBox={`0 0 294 ${height}`} role="group" aria-label="Current interactions between robots and resources">
