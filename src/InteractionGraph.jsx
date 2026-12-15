@@ -27,12 +27,11 @@ export default function InteractionGraph({run,second,selected,onSelect,conflict,
  const color=id=>ids.includes(id)?robotColor(id):'#a9bfcc';
  return <section className="interaction-view">
  <header><strong>Current interactions</strong></header>
- <svg viewBox={`0 0 294 ${height}`} role="group" aria-label="Robots grouped by station, with dashed arrows for yielding">
- <defs><marker id="dependency-tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="context-stroke"/></marker></defs>
+ <svg viewBox={`0 0 294 ${height}`} role="group" aria-label="Robots grouped by station, with dashed lines for yielding">
  {drawOrder.map(e=>{
   const a=pos.get(e.from),b=pos.get(resourceId(e.to)),peer=ids.includes(e.to);
   const path=peer?`M250 ${a.y} C287 ${a.y},287 ${b.y},251 ${b.y}`:`M89 ${b.y} C140 ${b.y},143 ${a.y},191 ${a.y}`;
-  return <path key={e.key} d={path} fill="none" onClick={e.label==='Yielding'?()=>inspect(e):undefined} style={{cursor:e.label==='Yielding'?'pointer':undefined}} opacity={(selected||conflict)&&!highlighted(e) ? .27 : 1} strokeWidth={highlighted(e)?2.8:1.5} stroke={matches(e)?'#ffba70':highlighted(e)?color(e.from):'#98afbf'} strokeDasharray={e.label==='Yielding'?'4 4':undefined} markerEnd={peer?'url(#dependency-tip)':undefined}><title>{e.from} → {e.to} · {e.label}</title></path>;
+  return <path key={e.key} d={path} fill="none" onClick={e.label==='Yielding'?()=>inspect(e):undefined} style={{cursor:e.label==='Yielding'?'pointer':undefined}} opacity={(selected||conflict)&&!highlighted(e) ? .27 : 1} strokeWidth={highlighted(e)?2.8:1.5} stroke={matches(e)?'#ffba70':highlighted(e)?color(e.from):'#98afbf'} strokeDasharray={e.label==='Yielding'?'4 4':undefined}><title>{e.from} → {e.to} · {e.label}</title></path>;
  })}
  {[...pos].map(([id,p])=><g key={id} role={ids.includes(id)?'button':undefined} tabIndex={ids.includes(id)?0:undefined} aria-pressed={ids.includes(id)?selected===id:undefined} aria-label={ids.includes(id)?id+' Follow':undefined} onClick={ids.includes(id)?()=>onSelect(id):undefined} onKeyDown={event=>{if(ids.includes(id)&&['Enter',' '].includes(event.key)){event.preventDefault();onSelect(id)}}} transform={`translate(${p.x} ${p.y})`}><rect x={ids.includes(id)?-29:-37} y="-15" width={ids.includes(id)?58:74} height="30" rx="7" fill={id===selected||targets.has(id)?'#294253':'#1d2d38'} strokeWidth={id===selected||targets.has(id)||id===conflict?.from||id===conflict?.to?2.5:1} stroke={id===conflict?.from||id===conflict?.to?'#ffba70':color(id)}/><text textAnchor="middle" dy="4">{id}</text></g>)}</svg>
  {!edges.length&&<p>No active assignments or waits.</p>}
